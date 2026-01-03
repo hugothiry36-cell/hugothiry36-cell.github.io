@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naturopathe – Accompagnement naturel</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fafaf8;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773') center/cover no-repeat;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: auto;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #6b8e23;
+      margin-bottom: 20px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+    .about img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .contact {
+      background-color: #eef2e6;
+      border-radius: 10px;
+      padding: 40px;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      background: #e0e5d8;
+    }
+    @media (max-width: 768px) {
+      .about {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Votre naturopathe</h1>
+  <p>Un accompagnement naturel et personnalisé pour retrouver équilibre, énergie et bien-être.</p>
+</header>
+
+<section>
+  <h2>Mes accompagnements</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Consultation en naturopathie</h3>
+      <p>Bilan global de votre hygiène de vie et conseils naturels adaptés à vos besoins.</p>
+    </div>
+    <div class="card">
+      <h3>Gestion du stress</h3>
+      <p>Techniques naturelles pour apaiser le mental et retrouver un équilibre émotionnel.</p>
+    </div>
+    <div class="card">
+      <h3>Alimentation & vitalité</h3>
+      <p>Accompagnement vers une alimentation saine, vivante et respectueuse de votre corps.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div>
+    <h2>À propos</h2>
+    <p>Naturopathe passionnée, je vous accompagne avec bienveillance vers un mieux-être global.
+    Mon approche est holistique, douce et respectueuse de votre rythme.</p>
+    <p>Chaque accompagnement est personnalisé afin de répondre au mieux à vos besoins spécifiques.</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef" alt="Bien-être naturel" />
+</section>
+
+<section>
+  <div class="contact">
+    <h2>Me contacter</h2>
+    <p>Pour prendre rendez-vous ou poser une question :</p>
+    <p><strong>Email :</strong> contact@naturopathe.fr</p>
+    <p><strong>Téléphone :</strong> 06 00 00 00 00</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 – Naturopathe | Site vitrine</p>
+</footer>
+
+</body>
+</html>
+
